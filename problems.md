@@ -9,3 +9,5 @@ Features which lack on different platform to support full-valued feed reader.
   - [ ] get by server any feedback from audio player
   - [ ] control from server audio player
 - [ ] get reactions on message (:+1:) from user 
+- [ ] minor
+  - [ ] doesn't follow redirect (3xx)
